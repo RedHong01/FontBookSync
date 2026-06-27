@@ -1,8 +1,12 @@
 # FontBookSync
 
-FontBookSync keeps user-installed font families aligned across macOS and
-Windows machines. It supports Mac-Mac, Win-Win, and Win-Mac setups by syncing
-through one shared vault folder.
+**Current version / 当前版本:** `v0.1.0`
+
+FontBookSync is a local-first font family sync tool for macOS and Windows. It
+keeps licensed user-installed fonts aligned across Mac-Mac, Win-Win, and
+Win-Mac setups through one shared vault folder.
+
+FontBookSync 是一个面向 macOS 和 Windows 的本地优先字体家族同步工具。它通过一个共享字体库，让多台 Mac 或 Windows 设备自动保持已授权安装字体的一致。
 
 Use this only for fonts you are licensed to install on every synced device. The
 tool copies font files you already have access to; it does not bypass font
